@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm *)",
+      "Bash(node *)",
+      "PowerShell(Stop-Process *)",
+      "PowerShell(Get-Item \"C:\\\\TRABAJO_PROYECTOS\\\\Cyberseguridad_presentacion\\\\public\\\\anonyv1.png\" | Select-Object Name, Length; Add-Type -AssemblyName System.Drawing; $img = [System.Drawing.Image]::FromFile\\(\"C:\\\\TRABAJO_PROYECTOS\\\\Cyberseguridad_presentacion\\\\public\\\\anonyv1.png\"\\); \"Dimensions: $\\($img.Width\\) x $\\($img.Height\\)\"; $img.Dispose\\(\\))"
+    ]
+  }
+}

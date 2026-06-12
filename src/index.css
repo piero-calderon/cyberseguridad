@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background: #050505;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Share Tech Mono', ui-monospace, monospace;
+  color: #ffffff;
+  cursor: default;
+  user-select: none;
+}
+
+/* Cuadrícula de fondo tipo centro de operaciones */
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(0, 191, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 191, 255, 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* Viñeta para enfoque central */
+.vignette {
+  background: radial-gradient(
+    ellipse at center,
+    transparent 0%,
+    transparent 45%,
+    rgba(5, 5, 5, 0.55) 80%,
+    rgba(5, 5, 5, 0.95) 100%
+  );
+}
+
+/* Texto con resplandor */
+.text-glow-green {
+  text-shadow: 0 0 8px rgba(0, 255, 102, 0.8), 0 0 18px rgba(0, 255, 102, 0.4);
+}
+.text-glow-blue {
+  text-shadow: 0 0 8px rgba(0, 191, 255, 0.8), 0 0 18px rgba(0, 191, 255, 0.4);
+}
+.text-glow-red {
+  text-shadow: 0 0 8px rgba(255, 59, 48, 0.8), 0 0 18px rgba(255, 59, 48, 0.4);
+}
+
+/* Línea de escaneo */
+.scanline-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(0, 255, 102, 0.08) 50%,
+    transparent
+  );
+  height: 40%;
+  pointer-events: none;
+  animation: scanline 6s linear infinite;
+}
+
+@keyframes scanline {
+  0% {
+    transform: translateY(-120%);
+  }
+  100% {
+    transform: translateY(320%);
+  }
+}
+
+/* Scrollbar oculto */
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
